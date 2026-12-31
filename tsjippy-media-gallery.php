@@ -5,7 +5,7 @@ namespace TSJIPPY\MEDIAGALLERY;
 /**
  * Plugin Name:          Tsjippy Media Gallery
  * Description:          This plugin adds a media gallery of downloadable pictures, video's and audio files.
- * Version:              10.8.7
+ * Version:              10.8.8
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
